@@ -17,4 +17,4 @@ public class Warehouse {
     public void setWarehouseId(Integer warehouseId) { this.warehouseId = warehouseId; }
     public Integer getCapacity() { return capacity; }
     public void setCapacity(Integer capacity) { this.capacity = capacity; }
-}
+} 
